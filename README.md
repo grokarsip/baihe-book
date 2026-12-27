@@ -66,6 +66,6 @@ Daftar pustaka novel baihe dalam 40 rak tematik yang dibagi ke 8 bagian.
 - Rak 37 · Kakak × Adik Tingkat (316 novel)
 - Rak 38 · Beda Usia di Dunia Bisnis & Hiburan (271 novel)
 
-Situs: https://musearchive.github.io/baihe-book/
+Situs: https://grokarsip.github.io/baihe-book/
 
 Situs ini tidak diindeks mesin pencari (meta robots noindex, nofollow dan robots.txt).
